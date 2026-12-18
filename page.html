@@ -1,0 +1,20 @@
+<!doctype html><html lang=en><meta charset=utf-8><title>Bean Line • Unexpected Conditions</title>
+<style>
+*{box-sizing:border-box;user-select:none}body{margin:0;background:#181514;color:#fff1d2;font: bold 15px Consolas,monospace;overflow:hidden}
+canvas,#glass,#intro,#hud{position:fixed;inset:0}#glass{background:radial-gradient(ellipse,transparent 45%,#150c054f 85%,#100906a6);pointer-events:none}
+#intro{padding:8vh 6vw;background:linear-gradient(90deg,#101412c9,transparent 67%);cursor:pointer}
+small,#tag,#action{letter-spacing:.19em;font-size:clamp(12px,1.1vw,19px)}
+h1{font:normal clamp(80px,11vw,190px)/.86 Impact,'Arial Black';margin:3vh 0 2vh;letter-spacing:-.025em}
+#tag{border-top:2px solid;padding-top:12px;width:max-content}
+#action{position:absolute;bottom:15vh;background:#f6b153;color:#201b15;padding:17px 23px;box-shadow:4px 4px #171612}
+#intro:hover #action{background:#ffcb79}
+#help{position:absolute;bottom:6vh;max-width:88vw;line-height:1.6;text-shadow:1px 2px 4px black}
+#hud{display:none;pointer-events:none;text-shadow:1px 2px 4px black}
+#order,#ammo,#line{position:absolute;background:#161a18d9;padding:11px 16px;border-left:4px solid #fac070}
+#order{top:4%;left:3%}#ammo{right:3%;bottom:5%;font-size:20px}
+#line{bottom:14%;left:50%;transform:translateX(-50%);text-align:center;width:max-content;max-width:85%;font-size:18px}
+#line:empty{display:none}#dot{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:22px Arial}
+</style>
+<body><div id=glass></div><div id=hud><div id=order></div><div id=dot>+</div><div id=line></div><div id=ammo></div></div>
+<div id=intro><small>WESTERN FRONT &nbsp; / &nbsp; 1916</small><h1 id=title>BEAN<br>LINE</h1><div id=tag>UNEXPECTED CONDITIONS</div><div id=action>▶ &nbsp; ENTER THE TRENCH</div>
+<div id=help>WASD &nbsp; Wade　·　Mouse &nbsp; Look　·　LMB &nbsp; Fire　·　RMB &nbsp; Aim　·　R &nbsp; Reload　·　E &nbsp; Use　·　Esc &nbsp; Pause</div></div>
